@@ -23,3 +23,9 @@ command_not_found_handle() {
 Tsundere() {
     echo "I-i am NOT a tsundere. stupid b-baka..."
 }
+
+Cutie() {
+    echo "I am not blushing. I was just rushing..."
+}
+
+
